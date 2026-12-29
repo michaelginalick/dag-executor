@@ -1,4 +1,4 @@
-# dep-executor
+# dag-executor
 
 A small example of a JSON DSL workflow engine written in Go. It is the companion code to this [blog post](https://michaelginalick.dev/posts/dag/).
 
